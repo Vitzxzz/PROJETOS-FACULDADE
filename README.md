@@ -12,3 +12,18 @@ Entre na pasta do projeto que quiser ver:
 cd projetos-faculdade/nome-do-projeto
 
 Siga as instruções do README dentro da pasta.
+
+Objetivos:
+Praticar o que aprendo nas aulas.
+
+Guardar meus projetos em um só lugar.
+
+Mostrar minha evolução em programação.
+
+Autor:
+Vitor Bonfim
+Estudante de Ciência da Computação – PUCPR, Curitiba/PR
+
+GitHub: https://github.com/Vitzxzz
+
+LinkedIn: https://www.linkedin.com/in/vitorgbonfim/
