@@ -1,7 +1,7 @@
-Projetos Faculdade
+Projetos Faculdade:
 Repositório onde reúno os projetos que desenvolvo durante a minha graduação em Ciência da Computação na PUCPR. Ele serve como registro do meu aprendizado durante as aulas.
 
-Sobre o repositório
+Sobre o repositório:
 Aqui ficam os exercícios, trabalhos e projetos pessoais que eu fizer ao longo do curso. Cada projeto fica em sua própria pasta, com um README explicando o que ele faz e como executá-lo.
 
 Como usar:
