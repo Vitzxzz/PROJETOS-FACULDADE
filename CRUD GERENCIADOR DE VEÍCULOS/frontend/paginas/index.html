@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TDE VITOR BONFIM</title>
+    <link rel="stylesheet" href="../estilos/index.css">
+</head>
+<body>
+    <header>
+        <h1>SISTEMA DE GARAGEM</h1>
+    </header>
+    <!--Classe main para conseguir utilizar o flexbox de maneira correta-->
+    <main class="container">
+         <!--Inicio da div da area que o usuario poderá cadastrar os veículos-->
+        <div class="area-cadastro">
+            <div class="titulocad">
+                <h3>INSIRA UM VEÍCULO!</h3>
+            </div>
+            <input type="text" id="modelo" placeholder="Digite o modelo do veículo!">
+            <input type="text" id="marca" placeholder="Digite a marca do veículo!">
+            <input type="number" id="ano" placeholder="Digite o ano do veículo!">
+            <input type="number" step="0.01" id="preco" placeholder="Digite o preço do veículo!">
+            <!--O step="0.01" permite que seja digitado valores decimais ou centavos ex: 85000.50-->
+            <button id="btnconfirma">Confirmar</button>
+        </div>
+         <!--Inicio da div da area que o usuario poderá ver os veículos-->
+        <div class="area-tabela">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Modelo</th>
+                        <th>Marca</th>
+                        <th>Ano</th>
+                        <th>Preço</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="corpotabela-carros">
+                   
+                </tbody>
+            </table>
+        </div>
+    </main>    
+    <script src="../codigos/index.js" defer></script>
+</body>
+</html>
